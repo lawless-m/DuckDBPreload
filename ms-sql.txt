@@ -1,0 +1,25 @@
+
+
+SageConnectString=Provider=MSDASQL;DSN=SageCRM ERP;UID=administrator;
+
+database: export
+server: 192.168.102.5
+
+
+Microsoft SQL Server ODBC Driver Version 06.03.9600
+
+Data Source Name: SageCRM ERP
+Data Source Description: Sage1000 Finance DB
+Server: 192.168.102.5
+Database: export
+Language: (Default)
+Translate Character Data: Yes
+Log Long Running Queries: No
+Log Driver Statistics: No
+Use Regional Settings: No
+Prepared Statements Option: Drop temporary procedures on disconnect
+Use Failover Server: No
+Use ANSI Quoted Identifiers: Yes
+Use ANSI Null, Paddings and Warnings: Yes
+Data Encryption: No
+

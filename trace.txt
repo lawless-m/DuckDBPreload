@@ -1,0 +1,213 @@
+========== DLL_PROCESS_ATTACH ==========
+\\rivsts05\Software\RocsMiddleware\CreditStatus\ODBC\simple_odbc.dll
+SQLAllocHandle: ENV
+SQLSetEnvAttr: called
+SQLAllocHandle: DBC
+SQLAllocHandle: DBC created at 0062F4C0, magic=434F4E4E
+SQLGetInfo: called with type=77
+SQLGetDiagRec: called
+SQLSetConnectAttr: called
+SQLSetConnectAttr: called
+SQLDriverConnect: called (ANSI)
+SQLDriverConnect: conn=0062F4C0
+SQLDriverConnect: conn->magic=434F4E4E (expected 434F4E4E)
+SQLDriverConnect: returning SQL_SUCCESS
+SQLGetDiagRec: called
+SQLGetFunctions: called with fid=0
+SQLGetFunctions: returning all functions supported
+SQLGetInfo: called with type=23
+SQLGetInfo: called with type=24
+SQLGetInfo: called with type=81
+SQLGetInfo: called with type=6
+SQLGetInfo: called with type=79
+SQLGetInfo: called with type=83
+SQLGetInfo: called with type=78
+SQLGetInfo: called with type=81
+SQLGetInfo: called with type=72
+SQLGetInfo: called with type=82
+SQLGetInfo: called with type=44
+SQLGetInfo: called with type=43
+SQLGetInfo: called with type=79
+SQLGetInfo: called with type=8
+SQLGetInfo: called with type=80
+SQLGetInfo: called with type=78
+SQLGetInfo: called with type=79
+SQLGetInfo: called with type=8
+SQLGetInfo: called with type=80
+SQLGetInfo: called with type=78
+SQLGetInfo: called with type=79
+SQLGetInfo: called with type=8
+SQLGetInfo: called with type=80
+SQLGetInfo: called with type=78
+SQLGetInfo: called with type=8
+SQLGetInfo: called with type=80
+SQLGetInfo: called with type=111
+SQLGetInfo: called with type=16
+SQLGetInfo: called with type=23
+SQLGetInfo: called with type=24
+SQLGetInfo: called with type=46
+SQLGetInfo: called with type=17
+SQLGetInfo: called with type=6
+SQLGetInfo: called with type=6
+SQLGetInfo: called with type=6
+SQLGetInfo: called with type=79
+SQLGetInfo: called with type=1
+SQLGetInfo: called with type=26
+SQLAllocStmt: called (ODBC 2.x compat)
+SQLAllocHandle: STMT, conn=0062F4C0
+SQLAllocHandle: STMT, conn->magic=434F4E4E (expected 434F4E4E)
+SQLAllocHandle: STMT created successfully
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLGetInfo: called with type=36
+SQLExecDirect: called (ANSI)
+SQLExecDirect: returning SQL_SUCCESS
+SQLRowCount: called
+SQLRowCount: returning 16 rows
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLDescribeCol: called (ANSI) for column 1
+SQLDescribeCol: col1 type=SQL_CHAR (1)
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=1 field=18
+SQLColAttribute: called (ANSI) col=1 field=10
+SQLDescribeCol: called (ANSI) for column 2
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=2 field=18
+SQLColAttribute: called (ANSI) col=2 field=10
+SQLDescribeCol: called (ANSI) for column 3
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=3 field=18
+SQLColAttribute: called (ANSI) col=3 field=10
+SQLGetInfo: called with type=30
+SQLGetInfo: called with type=34
+SQLGetInfo: called with type=32
+SQLGetInfo: called with type=35
+SQLColAttribute: called (ANSI) col=1 field=1011
+SQLColAttribute: called (ANSI) col=1 field=15
+SQLColAttribute: called (ANSI) col=1 field=17
+SQLColAttribute: called (ANSI) col=1 field=16
+SQLColAttribute: called (ANSI) col=1 field=1212
+SQLColAttribute: called (ANSI) col=1 field=11
+SQLColAttribute: called (ANSI) col=2 field=1011
+SQLColAttribute: called (ANSI) col=2 field=15
+SQLColAttribute: called (ANSI) col=2 field=17
+SQLColAttribute: called (ANSI) col=2 field=16
+SQLColAttribute: called (ANSI) col=2 field=1212
+SQLColAttribute: called (ANSI) col=2 field=11
+SQLColAttribute: called (ANSI) col=3 field=1011
+SQLColAttribute: called (ANSI) col=3 field=15
+SQLColAttribute: called (ANSI) col=3 field=17
+SQLColAttribute: called (ANSI) col=3 field=16
+SQLColAttribute: called (ANSI) col=3 field=1212
+SQLColAttribute: called (ANSI) col=3 field=11
+SQLGetInfo: called with type=17
+SQLGetInfo: called with type=17
+SQLGetInfo: called with type=36
+SQLGetInfo: called with type=39
+SQLGetInfo: called with type=39
+SQLGetInfo: called with type=18
+SQLGetInfo: called with type=18
+SQLGetInfo: called with type=29
+SQLGetInfo: called with type=41
+SQLAllocStmt: called (ODBC 2.x compat)
+SQLAllocHandle: STMT, conn=0062F4C0
+SQLAllocHandle: STMT, conn->magic=434F4E4E (expected 434F4E4E)
+SQLAllocHandle: STMT created successfully
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLExecDirect: called (ANSI)
+SQLExecDirect: returning SQL_SUCCESS
+SQLRowCount: called
+SQLRowCount: returning 16 rows
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLDescribeCol: called (ANSI) for column 1
+SQLDescribeCol: col1 type=SQL_CHAR (1)
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=1 field=18
+SQLColAttribute: called (ANSI) col=1 field=10
+SQLDescribeCol: called (ANSI) for column 2
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=2 field=18
+SQLColAttribute: called (ANSI) col=2 field=10
+SQLDescribeCol: called (ANSI) for column 3
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=3 field=18
+SQLColAttribute: called (ANSI) col=3 field=10
+SQLFreeStmt: called with option=2
+SQLFreeStmt: SQL_UNBIND - clearing bindings
+SQLFreeStmt: called with option=0
+SQLFreeStmt: SQL_CLOSE - resetting cursor
+SQLFreeStmt: called with option=3
+SQLFreeStmt: SQL_RESET_PARAMS - no-op
+SQLExecDirect: called (ANSI)
+SQLExecDirect: returning SQL_SUCCESS
+SQLRowCount: called
+SQLRowCount: returning 16 rows
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLNumResultCols: called
+SQLNumResultCols: returning 3 columns
+SQLDescribeCol: called (ANSI) for column 1
+SQLDescribeCol: col1 type=SQL_CHAR (1)
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=1 field=18
+SQLColAttribute: called (ANSI) col=1 field=10
+SQLDescribeCol: called (ANSI) for column 2
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=2 field=18
+SQLColAttribute: called (ANSI) col=2 field=10
+SQLDescribeCol: called (ANSI) for column 3
+SQLDescribeCol: returning SQL_SUCCESS
+SQLColAttribute: called (ANSI) col=3 field=18
+SQLColAttribute: called (ANSI) col=3 field=10
+SQLFreeStmt: called with option=2
+SQLFreeStmt: SQL_UNBIND - clearing bindings
+SQLFreeStmt: called with option=0
+SQLFreeStmt: SQL_CLOSE - resetting cursor
+SQLAllocStmt: called (ODBC 2.x compat)
+SQLAllocHandle: STMT, conn=0062F4C0
+SQLAllocHandle: STMT, conn->magic=434F4E4E (expected 434F4E4E)
+SQLAllocHandle: STMT created successfully
+SQLGetInfo: called with type=93
+SQLGetInfo: called with type=34
+SQLGetInfo: called with type=32
+SQLGetInfo: called with type=35
+SQLGetInfo: called with type=30
+SQLGetInfo: called with type=30
+SQLFreeStmt: called with option=1
+SQLFreeStmt: SQL_DROP - freeing statement
+SQLAllocStmt: called (ODBC 2.x compat)
+SQLAllocHandle: STMT, conn=0062F4C0
+SQLAllocHandle: STMT, conn->magic=434F4E4E (expected 434F4E4E)
+SQLAllocHandle: STMT created successfully
+SQLGetInfo: called with type=93
+SQLGetInfo: called with type=34
+SQLGetInfo: called with type=32
+SQLGetInfo: called with type=35
+SQLGetInfo: called with type=30
+SQLGetInfo: called with type=34
+SQLGetInfo: called with type=32
+SQLGetInfo: called with type=35
+SQLGetInfo: called with type=85
+SQLFreeStmt: called with option=1
+SQLFreeStmt: SQL_DROP - freeing statement
+SQLFreeStmt: called with option=1
+SQLFreeStmt: SQL_DROP - freeing statement
+SQLFreeStmt: called with option=2
+SQLFreeStmt: SQL_UNBIND - clearing bindings
+SQLFreeStmt: called with option=0
+SQLFreeStmt: SQL_CLOSE - resetting cursor
+SQLFreeStmt: called with option=1
+SQLFreeStmt: SQL_DROP - freeing statement

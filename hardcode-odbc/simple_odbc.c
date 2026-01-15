@@ -124,6 +124,22 @@ SQLRETURN SQL_API SQLAllocHandle(SQLSMALLINT ht, SQLHANDLE ih, SQLHANDLE *oh) {
     return SQL_ERROR;
 }
 
+/* ODBC 2.x compatibility functions */
+SQLRETURN SQL_API SQLAllocEnv(SQLHENV *phenv) {
+    debug_log("SQLAllocEnv: called (ODBC 2.x compat)");
+    return SQLAllocHandle(SQL_HANDLE_ENV, SQL_NULL_HANDLE, phenv);
+}
+
+SQLRETURN SQL_API SQLAllocConnect(SQLHENV henv, SQLHDBC *phdbc) {
+    debug_log("SQLAllocConnect: called (ODBC 2.x compat)");
+    return SQLAllocHandle(SQL_HANDLE_DBC, henv, phdbc);
+}
+
+SQLRETURN SQL_API SQLAllocStmt(SQLHDBC hdbc, SQLHSTMT *phstmt) {
+    debug_log("SQLAllocStmt: called (ODBC 2.x compat)");
+    return SQLAllocHandle(SQL_HANDLE_STMT, hdbc, phstmt);
+}
+
 /* SQLSetEnvAttr */
 SQLRETURN SQL_API SQLSetEnvAttr(SQLHENV h, SQLINTEGER a, SQLPOINTER v, SQLINTEGER l) {
     debug_log("SQLSetEnvAttr: called");
@@ -800,6 +816,15 @@ SQLRETURN SQL_API SQLFreeStmt(SQLHSTMT h, SQLUSMALLINT opt) {
             stmt->bound_col3 = NULL;
             stmt->ind1 = stmt->ind2 = stmt->ind3 = NULL;
             debug_log("SQLFreeStmt: SQL_UNBIND - clearing bindings");
+        } else if (opt == 1) {
+            /* SQL_DROP - free the statement handle */
+            debug_log("SQLFreeStmt: SQL_DROP - freeing statement");
+            stmt->magic = 0;
+            free(stmt);
+            return SQL_SUCCESS;
+        } else if (opt == 3) {
+            /* SQL_RESET_PARAMS - reset parameter bindings (we don't support params) */
+            debug_log("SQLFreeStmt: SQL_RESET_PARAMS - no-op");
         } else {
             sprintf(buf, "SQLFreeStmt: unknown option %d", opt);
             debug_log(buf);

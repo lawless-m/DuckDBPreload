@@ -1,5 +1,9 @@
 LIBRARY simple_odbc
 EXPORTS
+    ; ODBC 2.x compatibility functions
+    SQLAllocConnect
+    SQLAllocEnv
+    SQLAllocStmt
     ; Core ODBC 3.x functions
     SQLAllocHandle
     SQLBindCol
