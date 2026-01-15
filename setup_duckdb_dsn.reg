@@ -1,0 +1,35 @@
+Windows Registry Editor Version 5.00
+
+; DuckDB ODBC DSN Configuration with PostgreSQL Auto-Attach
+; This registry file configures a DuckDB ODBC Data Source Name (DSN)
+; that automatically attaches a PostgreSQL database on every connection.
+;
+; INSTRUCTIONS:
+; 1. Edit pg_auto_attach.sql with your PostgreSQL connection details
+; 2. Update the path in "session_init_sql_file" below to point to pg_auto_attach.sql
+; 3. Double-click this .reg file to import into Windows Registry
+; 4. Confirm the import when prompted
+;
+; NOTES:
+; - The DSN name is "DuckDB" (you can change this by editing the registry key name)
+; - The database defaults to ":memory:" (in-memory database)
+; - This uses the 32-bit driver path (Program Files (x86)) for 32-bit applications
+; - Change the driver path if your DuckDB ODBC driver is installed elsewhere
+; - Backslashes in paths must be doubled (e.g., C:\\path\\to\\file.sql)
+; - This creates a SYSTEM DSN (HKEY_LOCAL_MACHINE) accessible to all users
+; - Requires Administrator privileges to import
+
+; 32-bit ODBC DSN configuration (WOW6432Node for 32-bit apps on 64-bit Windows)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\DuckDB]
+"Driver"="\\\\rivsts05\\Software\\Data Warehouse\\DuckDB - 32bit - self compiled\\duckdb_odbc.dll"
+"Database"=":memory:"
+"allow_unsigned_extensions"="true"
+"session_init_sql_file"="C:\\Users\\matthew.heath\\Git\\DuckDBPreload\\pg_auto_attach.sql"
+
+; Optional: Add SHA256 hash for file integrity verification
+; Uncomment and add the hash if you want to ensure the SQL file hasn't been modified
+; "session_init_sql_file_sha256"="YOUR_SHA256_HASH_HERE"
+
+; Register this DSN in the list of available data sources (32-bit)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\ODBC Data Sources]
+"DuckDB"="DuckDB Driver"

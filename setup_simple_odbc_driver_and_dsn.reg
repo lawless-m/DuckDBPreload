@@ -1,0 +1,25 @@
+Windows Registry Editor Version 5.00
+
+; Register the driver first (32-bit)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBCINST.INI\FakeODBC Driver]
+"Driver"="C:\\Users\\matthew.heath\\Git\\DuckDBPreload\\simple_odbc\\build\\Release\\simple_odbc.dll"
+"Setup"="C:\\Users\\matthew.heath\\Git\\DuckDBPreload\\simple_odbc\\build\\Release\\simple_odbc.dll"
+"APILevel"="1"
+"ConnectFunctions"="YYN"
+"DriverODBCVer"="03.00"
+"FileUsage"="0"
+"SQLLevel"="1"
+
+; List the driver in installed drivers
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBCINST.INI\ODBC Drivers]
+"FakeODBC Driver"="Installed"
+
+; Configure the DSN to use the registered driver
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\FakeODBC]
+"Driver"="C:\\Users\\matthew.heath\\Git\\DuckDBPreload\\simple_odbc\\build\\Release\\simple_odbc.dll"
+"Database"=":memory:"
+"Description"="Fake ODBC driver with hardcoded test data"
+
+; Register this DSN in the list of available data sources (32-bit)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\ODBC Data Sources]
+"FakeODBC"="FakeODBC Driver"

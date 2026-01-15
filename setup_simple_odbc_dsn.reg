@@ -1,0 +1,14 @@
+Windows Registry Editor Version 5.00
+
+; Fake ODBC Driver DSN Configuration
+; This uses the custom simple_odbc.dll that returns hardcoded test data
+
+; 32-bit ODBC DSN configuration (WOW6432Node for 32-bit apps on 64-bit Windows)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\FakeODBC]
+"Driver"="C:\\Users\\matthew.heath\\Git\\DuckDBPreload\\simple_odbc\\build\\Release\\simple_odbc.dll"
+"Database"=":memory:"
+"Description"="Fake ODBC driver with hardcoded test data"
+
+; Register this DSN in the list of available data sources (32-bit)
+[HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\ODBC\ODBC.INI\ODBC Data Sources]
+"FakeODBC"="Fake ODBC Driver"

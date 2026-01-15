@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Enable ODBC Tracing
+[HKEY_LOCAL_MACHINE\SOFTWARE\ODBC\ODBC.INI\ODBC]
+"Trace"=dword:00000001
+"TraceFile"="C:\\tmp\\SQL.LOG"

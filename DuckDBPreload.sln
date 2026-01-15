@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "duckdb-odbc", "duckdb-odbc", "{223A16F5-D743-5D83-ADA5-C5548429A98C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{BF4F62B3-AB4B-07A0-A6E2-5DA119ECCA4F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{AF759651-C744-428D-5FD4-9A9D03342F94}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet-linux", "dotnet-linux", "{D8D38686-3F3A-664F-B6A9-13967D7F1114}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dotnet", "duckdb-odbc\test\tests\dotnet-linux\dotnet.csproj", "{EC0864C0-70CC-03D3-8F6B-A00605340BAF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC0864C0-70CC-03D3-8F6B-A00605340BAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC0864C0-70CC-03D3-8F6B-A00605340BAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC0864C0-70CC-03D3-8F6B-A00605340BAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC0864C0-70CC-03D3-8F6B-A00605340BAF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF4F62B3-AB4B-07A0-A6E2-5DA119ECCA4F} = {223A16F5-D743-5D83-ADA5-C5548429A98C}
+		{AF759651-C744-428D-5FD4-9A9D03342F94} = {BF4F62B3-AB4B-07A0-A6E2-5DA119ECCA4F}
+		{D8D38686-3F3A-664F-B6A9-13967D7F1114} = {AF759651-C744-428D-5FD4-9A9D03342F94}
+		{EC0864C0-70CC-03D3-8F6B-A00605340BAF} = {D8D38686-3F3A-664F-B6A9-13967D7F1114}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CDD7DDE5-68F2-497C-8DED-6B9EBE389C30}
+	EndGlobalSection
+EndGlobal
