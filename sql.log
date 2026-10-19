@@ -1,89 +1,89 @@
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocEnv 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocEnv 
 		HENV *              0x696AF4C8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocEnv  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocEnv  with return code 0 (SQL_SUCCESS)
 		HENV *              0x696AF4C8 ( 0x02B8B3F0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetEnvAttr 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetEnvAttr 
 		SQLHENV             0x02B8B3F0
 		SQLINTEGER                 201 <SQL_ATTR_CONNECTION_POOLING>
 		SQLPOINTER          0x0019E8D8
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x0019E8D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetEnvAttr  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetEnvAttr  with return code 0 (SQL_SUCCESS)
 		SQLHENV             0x02B8B3F0
 		SQLINTEGER                 201 <SQL_ATTR_CONNECTION_POOLING>
 		SQLPOINTER          0x0019E8D8 (0) <SQL_CP_OFF>
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x0019E8D4 (4096)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocEnv 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocEnv 
 		HENV *              0x696AF4CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocEnv  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocEnv  with return code 0 (SQL_SUCCESS)
 		HENV *              0x696AF4CC ( 0x02B8B470)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetEnvAttr 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetEnvAttr 
 		SQLHENV             0x02B8B470
 		SQLINTEGER                 201 <SQL_ATTR_CONNECTION_POOLING>
 		SQLPOINTER                 0 <SQL_CP_OFF>
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetEnvAttr  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetEnvAttr  with return code 0 (SQL_SUCCESS)
 		SQLHENV             0x02B8B470
 		SQLINTEGER                 201 <SQL_ATTR_CONNECTION_POOLING>
 		SQLPOINTER                 0 <SQL_CP_OFF>
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocConnect 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocConnect 
 		HENV                0x02B8B470
 		HDBC *              0x0019EB70
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocConnect  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocConnect  with return code 0 (SQL_SUCCESS)
 		HENV                0x02B8B470
 		HDBC *              0x0019EB70 ( 0x02B8BD70)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       10 <SQL_ODBC_VER>
 		PTR                 0x0019F78C 
 		SWORD                       22 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       10 <SQL_ODBC_VER>
 		PTR                 0x0019F78C [      -3] "03.80.0000\ 0"
 		SWORD                       22 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 101 <SQL_ATTR_ACCESS_MODE>
 		SQLPOINTER                 1 <SQL_MODE_READ_ONLY>
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectAttrW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectAttrW  with return code 0 (SQL_SUCCESS)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 101 <SQL_ATTR_ACCESS_MODE>
 		SQLPOINTER                 1 <SQL_MODE_READ_ONLY>
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 103 <SQL_ATTR_LOGIN_TIMEOUT>
 		SQLPOINTER                15
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectAttrW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectAttrW  with return code 0 (SQL_SUCCESS)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 103 <SQL_ATTR_LOGIN_TIMEOUT>
 		SQLPOINTER                15
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDriverConnectW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDriverConnectW 
 		HDBC                0x02B8BD70
 		HWND                0x00000000
 		WCHAR *             0x69F22420 [      -3] "******\ 0"
@@ -93,7 +93,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDriverConnectW
 		SWORD *             0x00000000
 		UWORD                        0 <SQL_DRIVER_NOPROMPT>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDriverConnectW  with return code 1 (SQL_SUCCESS_WITH_INFO)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDriverConnectW  with return code 1 (SQL_SUCCESS_WITH_INFO)
 		HDBC                0x02B8BD70
 		HWND                0x00000000
 		WCHAR *             0x69F22420 [      -3] "******\ 0"
@@ -105,7 +105,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDriverConnectW  with return code 1 (SQL_SUCCES
 
 		DIAG [01000] The driver returned invalid (or failed to return) SQL_DRIVER_ODBC_VER:  (444) 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -115,7 +115,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F2F0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -125,7 +125,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F2F0 (71)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  2 
@@ -135,9 +135,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F2F0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E960
 		SDWORD *            0x0019EA10
@@ -145,9 +145,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW
 		SWORD                      512 
 		SWORD *             0x0019EA14
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E960
 		SDWORD *            0x0019EA10
@@ -155,7 +155,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDL
 		SWORD                      512 
 		SWORD *             0x0019EA14
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  2 
@@ -165,210 +165,210 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F2F0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F774 
 		SWORD                       30 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F774 [      -3] "SimpleODBC\ 0"
 		SWORD                       30 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       77 <SQL_DRIVER_ODBC_VER>
 		PTR                 0x0019F75C 
 		SWORD                       24 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       77 <SQL_DRIVER_ODBC_VER>
 		PTR                 0x0019F75C [      -3] "02.00\ 0"
 		SWORD                       24 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       79 <SQL_POS_OPERATIONS>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       79 <SQL_POS_OPERATIONS>
 		PTR                 0x0019F4C4 ( 0x00000022)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       83 <SQL_STATIC_SENSITIVITY>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       83 <SQL_STATIC_SENSITIVITY>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       78 <SQL_LOCK_TYPES>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       78 <SQL_LOCK_TYPES>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       81 <SQL_GETDATA_EXTENSIONS>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       81 <SQL_GETDATA_EXTENSIONS>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       72 <SQL_TXN_ISOLATION_OPTION>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       72 <SQL_TXN_ISOLATION_OPTION>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       82 <SQL_BOOKMARK_PERSISTENCE>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       82 <SQL_BOOKMARK_PERSISTENCE>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       44 <SQL_SCROLL_OPTIONS>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       44 <SQL_SCROLL_OPTIONS>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       43 <SQL_SCROLL_CONCURRENCY>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       43 <SQL_SCROLL_CONCURRENCY>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      144 <SQL_DYNAMIC_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      144 <SQL_DYNAMIC_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4 ( 0x00001000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      150 <SQL_KEYSET_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      150 <SQL_KEYSET_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4 ( 0x00001000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      167 <SQL_STATIC_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      167 <SQL_STATIC_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4 ( 0x00001000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      146 <SQL_FORWARD_ONLY_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      146 <SQL_FORWARD_ONLY_CURSOR_ATTRIBUTES1>
 		PTR                 0x0019F4C4 ( 0x00000000)
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      151 <SQL_KEYSET_CURSOR_ATTRIBUTES2>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
 		HDBC                0x02B8BD70
 		UWORD                      151 <SQL_KEYSET_CURSOR_ATTRIBUTES2>
 		PTR                 0x0019F4C4
@@ -377,14 +377,14 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
 
 		DIAG [S1096] [Microsoft][ODBC Driver Manager] Information type out of range (0) 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      168 <SQL_STATIC_CURSOR_ATTRIBUTES2>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
 		HDBC                0x02B8BD70
 		UWORD                      168 <SQL_STATIC_CURSOR_ATTRIBUTES2>
 		PTR                 0x0019F4C4
@@ -393,275 +393,275 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code -1 (SQL_ERROR)
 
 		DIAG [S1096] [Microsoft][ODBC Driver Manager] Information type out of range (0) 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                      111 <SQL_NEED_LONG_DATA_LEN>
 		PTR                 0x0019F4C8 
 		SWORD                      512 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      111 <SQL_NEED_LONG_DATA_LEN>
 		PTR                 0x0019F4C8 [      -3] "\ 0"
 		SWORD                      512 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       16 <SQL_DATABASE_NAME>
 		PTR                 0x00000000 
 		SWORD                        0 
 		SWORD *             0x0019F4C0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       16 <SQL_DATABASE_NAME>
 		PTR                 0x00000000 <null pointer>
 		SWORD                        0 
 		SWORD *             0x0019F4C0 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       23 <SQL_CURSOR_COMMIT_BEHAVIOR>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       23 <SQL_CURSOR_COMMIT_BEHAVIOR>
 		PTR                 0x0019F4C4 (0) <SQL_CB_DELETE>
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       24 <SQL_CURSOR_ROLLBACK_BEHAVIOR>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       24 <SQL_CURSOR_ROLLBACK_BEHAVIOR>
 		PTR                 0x0019F4C4 (0) <SQL_CB_DELETE>
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       46 <SQL_TXN_CAPABLE>
 		PTR                 0x0019F4C4
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       46 <SQL_TXN_CAPABLE>
 		PTR                 0x0019F4C4 (0) <SQL_TC_NONE>
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                   1 <SQL_ATTR_MAX_ROWS>
 		SQLPOINTER                 0
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectOption 
+		HDBC                0x0072F360
 		SQLINTEGER                   1 <SQL_MAX_ROWS>
 		SQLPOINTER                 0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		SQLINTEGER                   1 <SQL_MAX_ROWS>
 		SQLPOINTER                 0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                   1 <SQL_ATTR_MAX_ROWS>
 		SQLPOINTER                 0
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                   0 <SQL_ATTR_QUERY_TIMEOUT>
 		SQLPOINTER                 0
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetConnectOption 
+		HDBC                0x0072F360
 		SQLINTEGER                   0 <SQL_QUERY_TIMEOUT>
 		SQLPOINTER                 0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		SQLINTEGER                   0 <SQL_QUERY_TIMEOUT>
 		SQLPOINTER                 0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                   0 <SQL_ATTR_QUERY_TIMEOUT>
 		SQLPOINTER                 0
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
 		PTR                 0x0019F6C8 
 		SWORD                       84 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
 		PTR                 0x0019F6C8 [      -3] "SimpleODBC\ 0"
 		SWORD                       84 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6E8 
 		SWORD                       52 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6E8 [      -3] "SimpleODBC\ 0"
 		SWORD                       52 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6E8 
 		SWORD                       52 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6E8 [      -3] "SimpleODBC\ 0"
 		SWORD                       52 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6EC 
 		SWORD                       48 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                        6 <SQL_DRIVER_NAME>
 		PTR                 0x0019F6EC [      -3] "SimpleODBC\ 0"
 		SWORD                       48 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetFunctions 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetFunctions 
 		HDBC                0x02B8BD70
 		UWORD                      999 
-		UWORD *             0x00653218
+		UWORD *             0x007533D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetFunctions  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetFunctions  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                      999 
-		UWORD *             0x00653218 (16382)
+		UWORD *             0x007533D8 (16382)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                        1 <SQL_ACTIVE_STATEMENTS>
 		PTR                 0x0019F754
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                        1 <SQL_ACTIVE_STATEMENTS>
 		PTR                 0x0019F754 (78)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 109 <SQL_ATTR_CURRENT_CATALOG>
 		SQLPOINTER          0x0019F560 
 		SQLINTEGER                 514 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectOption 
+		HDBC                0x0072F360
 		UWORD                      109 
 		PTR                0x0019F1AC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		UWORD                      109 
 		PTR                0x0019F1AC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 109 <SQL_ATTR_CURRENT_CATALOG>
 		SQLPOINTER          0x0019F560 
 		SQLINTEGER                 514 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       26 <SQL_DEFAULT_TXN_ISOLATION>
 		PTR                 0x0019F748
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       26 <SQL_DEFAULT_TXN_ISOLATION>
 		PTR                 0x0019F748 (0) <unknown>
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocStmt 
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019FB38
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019FB38 ( 0x02B8C958)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065C7A8 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075A0F8 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
 		SDWORD                    74
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
 		SDWORD                    74
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
 		SDWORD                    74
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065C7A8 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075A0F8 [      74] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ a"
 		SDWORD                    74
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -671,27 +671,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -701,35 +701,35 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065DA48 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
+		WCHAR *             0x0075B398 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
 		SDWORD                   126
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
 		SDWORD                   126
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
 		SDWORD                   126
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065DA48 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
+		WCHAR *             0x0075B398 [     126] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ a"
 		SDWORD                   126
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -739,27 +739,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -769,35 +769,35 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065F0C0 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
+		WCHAR *             0x0075CA10 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
 		SDWORD                   214
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
 		SDWORD                   214
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8C0E0 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
 		SDWORD                   214
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8C958
-		WCHAR *             0x0065F0C0 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
+		WCHAR *             0x0075CA10 [     214] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ a"
 		SDWORD                   214
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -807,27 +807,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -837,35 +837,35 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8C958
-		WCHAR *             0x006609C8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075E318 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8CCC8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UCHAR *             0x02B8CCC8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8C958
-		WCHAR *             0x006609C8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075E318 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -875,27 +875,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019EF20
 		SDWORD *            0x0019EFD0
 		WCHAR *             0x0019EB20 
 		SWORD                      512 
 		SWORD *             0x0019EFD4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -905,191 +905,191 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F8B0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       36 <SQL_MULT_RESULT_SETS>
 		PTR                 0x0019F5C0 
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       36 <SQL_MULT_RESULT_SETS>
 		PTR                 0x0019F5C0 [      -3] "\ 0"
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                1227 <unknown>
 		SQLPOINTER          [Unknown attribute 1227]
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                     1227 <unknown>
 		SQLPOINTER          [Unknown attribute 1227]
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                     1227 <unknown>
 		SQLPOINTER          [Unknown attribute 1227]
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                1227 <unknown>
 		SQLPOINTER          [Unknown attribute 1227]
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                1228 <unknown>
 		SQLPOINTER          [Unknown attribute 1228]
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLSetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLSetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                     1228 <unknown>
 		SQLPOINTER          [Unknown attribute 1228]
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                     1228 <unknown>
 		SQLPOINTER          [Unknown attribute 1228]
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLSetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLSetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                1228 <unknown>
 		SQLPOINTER          [Unknown attribute 1228]
 		SQLINTEGER                  -6 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F688
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F688
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F688
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F688
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F684
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                        7 
 		PTR                0x0019F684
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                        7 
 		PTR                0x0019F684
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F684
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F67C
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectOption 
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F67C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F67C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F67C
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
 		HSTMT               0x02B8C958
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
+		HSTMT               0x0072D448
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8C958
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLExecDirectW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLExecDirectW 
 		HSTMT               0x02B8C958
-		WCHAR *             0x006609C8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075E318 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
-		WCHAR *             0x006609C8 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
+		WCHAR *             0x0075E318 [     263] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a"
 		SDWORD                   263
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLRowCount 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLRowCount 
 		HSTMT               0x02B8C958
 		SQLLEN *            0x0019F678
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		SQLLEN *            0x0019F678 (16)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8C958
 		SWORD *             0x0019F67C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		SWORD *             0x0019F67C (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8C958
 		SWORD *             0x0019F210
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		SWORD *             0x0019F210 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		WCHAR *             0x00000000 
@@ -1100,7 +1100,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019F218
 		SWORD *             0x0019F1F4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		WCHAR *             0x00000000 <null pointer>
@@ -1111,7 +1111,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019F218 (0)
 		SWORD *             0x0019F1F4 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1120,7 +1120,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F1F8
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1129,7 +1129,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F1F8 (24)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1138,7 +1138,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F200
 		SQLLEN *            0x0019F20C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1147,7 +1147,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F200 (0)
 		SQLLEN *            0x0019F20C (8)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		WCHAR *             0x00000000 
@@ -1158,7 +1158,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019F218
 		SWORD *             0x0019F1F4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		WCHAR *             0x00000000 <null pointer>
@@ -1169,7 +1169,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019F218 (2)
 		SWORD *             0x0019F1F4 (1)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1178,7 +1178,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F1F8
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1187,7 +1187,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F1F8 (6)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1196,7 +1196,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F200
 		SQLLEN *            0x0019F20C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1205,7 +1205,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F200 (0)
 		SQLLEN *            0x0019F20C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		WCHAR *             0x00000000 
@@ -1216,7 +1216,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019F218
 		SWORD *             0x0019F1F4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		WCHAR *             0x00000000 <null pointer>
@@ -1227,7 +1227,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019F218 (2)
 		SWORD *             0x0019F1F4 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1236,7 +1236,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F1F8
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -1245,7 +1245,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F1F8 (32)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1254,7 +1254,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019F200
 		SQLLEN *            0x0019F20C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -1263,159 +1263,159 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019F200 (0)
 		SQLLEN *            0x0019F20C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F640
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F640
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F640
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F640
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F26C
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F26C (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F26C
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F26C (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F26C
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F26C (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F26C
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F26C (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (24)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                     1212 <unknown>
@@ -1424,7 +1424,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                     1212 <unknown>
@@ -1433,7 +1433,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1442,7 +1442,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1451,79 +1451,79 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (6)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                     1212 <unknown>
@@ -1532,7 +1532,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                     1212 <unknown>
@@ -1541,7 +1541,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1550,7 +1550,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1559,79 +1559,79 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                        1 <unknown>
-		PTR                0x0066CC00
+		PTR                0x0076A558
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (32)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       15 <SQL_DESC_TABLE_NAME>
-		PTR                0x0066CD10
+		PTR                0x0076A668
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       17 <SQL_DESC_CATALOG_NAME>
-		PTR                0x0066CE20
+		PTR                0x0076A778
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       16 <SQL_DESC_SCHEMA_NAME>
-		PTR                0x0066CF30
+		PTR                0x0076A888
 		SWORD                      258 
 		SWORD *             0x0019F0D0 (0)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                     1212 <unknown>
@@ -1640,7 +1640,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                     1212 <unknown>
@@ -1649,7 +1649,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1658,7 +1658,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        3 
 		UWORD                       11 <SQL_DESC_AUTO_UNIQUE_VALUE>
@@ -1667,201 +1667,201 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x00000000
 		SQLLEN *            0x0019F0D8 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
 		PTR                 0x00000000 
 		SWORD                        0 
 		SWORD *             0x0019F1D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
 		PTR                 0x00000000 <null pointer>
 		SWORD                        0 
-		SWORD *             0x0019F1D4 (3838)
+		SWORD *             0x0019F1D4 (62)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
-		PTR                 0x006726A8 
-		SWORD                     3840 
+		PTR                 0x007654E0 
+		SWORD                       64 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       17 <SQL_DBMS_NAME>
-		PTR                 0x006726A8 [      -3] "SimpleODBC\ 0"
-		SWORD                     3840 
+		PTR                 0x007654E0 [      -3] "SimpleODBC\ 0"
+		SWORD                       64 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       36 <SQL_MULT_RESULT_SETS>
 		PTR                 0x0019F1D0 
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       36 <SQL_MULT_RESULT_SETS>
 		PTR                 0x0019F1D0 [      -3] "\ 0"
 		SWORD                        4 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       39 <SQL_OWNER_TERM>
 		PTR                 0x00000000 
 		SWORD                        0 
 		SWORD *             0x0019F1D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       39 <SQL_OWNER_TERM>
 		PTR                 0x00000000 <null pointer>
 		SWORD                        0 
 		SWORD *             0x0019F1D4 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       39 <SQL_OWNER_TERM>
-		PTR                 0x0062F300 
+		PTR                 0x0072F5C0 
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       39 <SQL_OWNER_TERM>
-		PTR                 0x0062F300 [      -3] "\ 0"
+		PTR                 0x0072F5C0 [      -3] "\ 0"
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       18 <SQL_DBMS_VER>
 		PTR                 0x00000000 
 		SWORD                        0 
 		SWORD *             0x0019F1D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       18 <SQL_DBMS_VER>
 		PTR                 0x00000000 <null pointer>
 		SWORD                        0 
 		SWORD *             0x0019F1D4 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       18 <SQL_DBMS_VER>
-		PTR                 0x0062F440 
+		PTR                 0x0072F640 
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       18 <SQL_DBMS_VER>
-		PTR                 0x0062F440 [      -3] "\ 0"
+		PTR                 0x0072F640 [      -3] "\ 0"
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       29 <SQL_IDENTIFIER_QUOTE_CHAR>
 		PTR                 0x00000000 
 		SWORD                     2048 
 		SWORD *             0x0019F534
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       29 <SQL_IDENTIFIER_QUOTE_CHAR>
 		PTR                 0x00000000 <null pointer>
 		SWORD                     2048 
 		SWORD *             0x0019F534 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       41 <SQL_CATALOG_NAME_SEPARATOR>
 		PTR                 0x00000000 
 		SWORD                     2048 
 		SWORD *             0x0019F534
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       41 <SQL_CATALOG_NAME_SEPARATOR>
 		PTR                 0x00000000 <null pointer>
 		SWORD                     2048 
 		SWORD *             0x0019F534 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNativeSqlW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNativeSqlW 
 		HDBC                0x02B8BD70
-		WCHAR *             0x006609C8 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
+		WCHAR *             0x0075E318 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
 		SDWORD                    -3
 		WCHAR *             0x00000000 
 		SDWORD                     0
 		SDWORD *            0x0019F578
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNativeSqlW 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNativeSqlW 
+		HDBC                0x0072F360
 		WCHAR *             0x02B8CEE8 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
 		SDWORD                    -3
 		WCHAR *             0x00000000 
 		SDWORD                     0
 		SDWORD *            0x0019F578
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNativeSqlW  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNativeSqlW  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		WCHAR *             0x02B8CEE8 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
 		SDWORD                    -3
 		WCHAR *             0x00000000 
 		SDWORD                     0
 		SDWORD *            0x0019F578
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNativeSqlW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNativeSqlW  with return code -2 (SQL_INVALID_HANDLE)
 		HDBC                0x02B8BD70
-		WCHAR *             0x006609C8 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
+		WCHAR *             0x0075E318 [      -3] "SELECT ARC.arc_customer, Sum(slitemm.unall_amount), ARC.arc_credit_limit\ d\ aFROM export.scheme.AccountsReceivable_Customer ARC\ d\ aLEFT OUTER JOIN export.scheme.slitemm slitemm ON (slitemm.customer = ARC.arc_customer)\ d\ aGROUP BY ARC.arc_customer, ARC.arc_credit_limit\ d\ a\ 0"
 		SDWORD                    -3
 		WCHAR *             0x00000000 
 		SDWORD                     0
 		SDWORD *            0x0019F578
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocStmt 
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F32C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F32C ( 0x02B8CCC8)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x00666FC8 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
+		WCHAR *             0x00764920 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
 		SDWORD                    55
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x007590F8
 		UCHAR *             0x02B8C460 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
 		SDWORD                    55
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UCHAR *             0x02B8C460 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
 		SDWORD                    55
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x00666FC8 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
+		WCHAR *             0x00764920 [      55] "SELECT * FROM export.scheme.AccountsReceivable_Customer"
 		SDWORD                    55
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8CCC8
 		SQLSMALLINT                  1 
@@ -1871,27 +1871,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F050
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B5F0
+		HSTMT               0x007590F8
 		WCHAR *             0x0019E6C0
 		SDWORD *            0x0019E770
 		WCHAR *             0x0019E2C0 
 		SWORD                      512 
 		SWORD *             0x0019E774
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B5F0
+		HSTMT               0x007590F8
 		WCHAR *             0x0019E6C0
 		SDWORD *            0x0019E770
 		WCHAR *             0x0019E2C0 
 		SWORD                      512 
 		SWORD *             0x0019E774
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8CCC8
 		SQLSMALLINT                  1 
@@ -1901,133 +1901,133 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F050
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F3D8
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F3D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F3D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F3D8
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F3D4
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        7 
 		PTR                0x0019F3D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        7 
 		PTR                0x0019F3D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F3D4
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F3CC
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectOption 
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F3CC
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
 		HSTMT               0x02B8CCC8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
+		HSTMT               0x007590F8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8CCC8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLExecDirectW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLExecDirectW 
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      65] "SELECT * FROM export.scheme.AccountsReceivable_Customer WHERE 1=0"
+		WCHAR *             0x006F0BD0 [      65] "SELECT * FROM export.scheme.AccountsReceivable_Customer WHERE 1=0"
 		SDWORD                    65
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      65] "SELECT * FROM export.scheme.AccountsReceivable_Customer WHERE 1=0"
+		WCHAR *             0x006F0BD0 [      65] "SELECT * FROM export.scheme.AccountsReceivable_Customer WHERE 1=0"
 		SDWORD                    65
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLRowCount 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLRowCount 
 		HSTMT               0x02B8CCC8
 		SQLLEN *            0x0019F3C8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SQLLEN *            0x0019F3C8 (16)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019F3CC (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019EF60
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019EF60 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		WCHAR *             0x00000000 
@@ -2038,7 +2038,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		WCHAR *             0x00000000 <null pointer>
@@ -2049,7 +2049,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (0)
 		SWORD *             0x0019EF44 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2058,7 +2058,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2067,7 +2067,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (24)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2076,7 +2076,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2085,7 +2085,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (8)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		WCHAR *             0x00000000 
@@ -2096,7 +2096,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		WCHAR *             0x00000000 <null pointer>
@@ -2107,7 +2107,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (2)
 		SWORD *             0x0019EF44 (1)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2116,7 +2116,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2125,7 +2125,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (6)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2134,7 +2134,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2143,7 +2143,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		WCHAR *             0x00000000 
@@ -2154,7 +2154,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		WCHAR *             0x00000000 <null pointer>
@@ -2165,7 +2165,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (2)
 		SWORD *             0x0019EF44 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2174,7 +2174,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2183,7 +2183,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (32)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2192,7 +2192,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2201,75 +2201,75 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F390
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F390
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F390
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F390
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 <SQL_RESET_PARAMS>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepareW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepareW 
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      35] "SELECT * FROM export.scheme.slitemm"
+		WCHAR *             0x006F0BD0 [      35] "SELECT * FROM export.scheme.slitemm"
 		SDWORD                    35
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrepare 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrepare 
+		HSTMT               0x007590F8
 		UCHAR *             0x02B8C460 [      35] "SELECT * FROM export.scheme.slitemm"
 		SDWORD                    35
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepare  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UCHAR *             0x02B8C460 [      35] "SELECT * FROM export.scheme.slitemm"
 		SDWORD                    35
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrepareW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      35] "SELECT * FROM export.scheme.slitemm"
+		WCHAR *             0x006F0BD0 [      35] "SELECT * FROM export.scheme.slitemm"
 		SDWORD                    35
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8CCC8
 		SQLSMALLINT                  1 
@@ -2279,27 +2279,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F050
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B5F0
+		HSTMT               0x007590F8
 		WCHAR *             0x0019E6C0
 		SDWORD *            0x0019E770
 		WCHAR *             0x0019E2C0 
 		SWORD                      512 
 		SWORD *             0x0019E774
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B5F0
+		HSTMT               0x007590F8
 		WCHAR *             0x0019E6C0
 		SDWORD *            0x0019E770
 		WCHAR *             0x0019E2C0 
 		SWORD                      512 
 		SWORD *             0x0019E774
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8CCC8
 		SQLSMALLINT                  1 
@@ -2309,133 +2309,133 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F050
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F3D8
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F3D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F3D8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F3D8
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F3D4
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        7 
 		PTR                0x0019F3D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        7 
 		PTR                0x0019F3D4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   7 <SQL_ATTR_CONCURRENCY>
 		SQLPOINTER          0x0019F3D4
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectAttrW 
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F3CC
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetConnectOption 
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetConnectOption 
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
-		HDBC                0x0062F4C0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectOption  with return code -2 (SQL_INVALID_HANDLE)
+		HDBC                0x0072F360
 		UWORD                      108 
 		PTR                0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetConnectAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHDBC             0x02B8BD70
 		SQLINTEGER                 108 <SQL_ATTR_TXN_ISOLATION>
 		SQLPOINTER          0x0019F3CC
 		SQLINTEGER                   4 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
 		HSTMT               0x02B8CCC8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLParamOptions 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLParamOptions 
+		HSTMT               0x007590F8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLParamOptions  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8CCC8
 		SQLULEN                    1
 		SQLULEN *           0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLExecDirectW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLExecDirectW 
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      45] "SELECT * FROM export.scheme.slitemm WHERE 1=0"
+		WCHAR *             0x006F0BD0 [      45] "SELECT * FROM export.scheme.slitemm WHERE 1=0"
 		SDWORD                    45
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLExecDirectW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
-		WCHAR *             0x005F1290 [      45] "SELECT * FROM export.scheme.slitemm WHERE 1=0"
+		WCHAR *             0x006F0BD0 [      45] "SELECT * FROM export.scheme.slitemm WHERE 1=0"
 		SDWORD                    45
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLRowCount 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLRowCount 
 		HSTMT               0x02B8CCC8
 		SQLLEN *            0x0019F3C8
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLRowCount  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SQLLEN *            0x0019F3C8 (16)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019F3CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019F3CC (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLNumResultCols 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLNumResultCols 
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019EF60
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLNumResultCols  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		SWORD *             0x0019EF60 (3)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		WCHAR *             0x00000000 
@@ -2446,7 +2446,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		WCHAR *             0x00000000 <null pointer>
@@ -2457,7 +2457,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (0)
 		SWORD *             0x0019EF44 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2466,7 +2466,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2475,7 +2475,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (24)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2484,7 +2484,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2493,7 +2493,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (8)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		WCHAR *             0x00000000 
@@ -2504,7 +2504,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		WCHAR *             0x00000000 <null pointer>
@@ -2515,7 +2515,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (2)
 		SWORD *             0x0019EF44 (1)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2524,7 +2524,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2533,7 +2533,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (6)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2542,7 +2542,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2551,7 +2551,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLDescribeColW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		WCHAR *             0x00000000 
@@ -2562,7 +2562,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLDescribeColW
 		SWORD *             0x0019EF68
 		SWORD *             0x0019EF44
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		WCHAR *             0x00000000 <null pointer>
@@ -2573,7 +2573,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLDescribeColW  with return code 0 (SQL_SUCCESS)
 		SWORD *             0x0019EF68 (2)
 		SWORD *             0x0019EF44 (0)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2582,7 +2582,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF48
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       18 <SQL_DESC_LABEL>
@@ -2591,7 +2591,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF48 (32)
 		SQLLEN *            0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLColAttributesW 
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2600,7 +2600,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLColAttributesW
 		SWORD *             0x0019EF50
 		SQLLEN *            0x0019EF5C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        3 
 		UWORD                       10 <SQL_DESC_UPDATABLE>
@@ -2609,149 +2609,149 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLColAttributesW  with return code 0 (SQL_SUCCES
 		SWORD *             0x0019EF50 (0)
 		SQLLEN *            0x0019EF5C (24)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F390
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F390
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B5F0
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x007590F8
 		UWORD                        6 
 		PTR                0x0019F390
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8CCC8
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F390
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocStmt 
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F37C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F37C ( 0x02B8D038)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       93 <SQL_QUOTED_IDENTIFIER_CASE>
 		PTR                 0x0019F3B0
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       93 <SQL_QUOTED_IDENTIFIER_CASE>
 		PTR                 0x0019F3B0 (0) <unknown>
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F398
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F398 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F398
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F398 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F398
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F398 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F398
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F398 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F398
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F398 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrimaryKeysW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrimaryKeysW 
 		HSTMT               0x02B8D038
-		WCHAR *             0x005FD694 [      -3] "export\ 0"
+		WCHAR *             0x006FD70C [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
 		SWORD                       -3 
-		WCHAR *             0x00658D3C [      -3] "scheme.AccountsReceivable_Customer\ 0"
+		WCHAR *             0x007565BC [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLPrimaryKeysW 
-		HSTMT               0x0065B410
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLPrimaryKeysW 
+		HSTMT               0x00758F18
 		WCHAR *             0x02B8C4C8 [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
@@ -2759,8 +2759,8 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLPrimaryKeysW
 		WCHAR *             0x02B8C0E0 [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrimaryKeysW  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B410
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrimaryKeysW  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x00758F18
 		WCHAR *             0x02B8C4C8 [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
@@ -2768,16 +2768,16 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrimaryKeysW  with return code -2 (SQL_INVALID
 		WCHAR *             0x02B8C0E0 [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLPrimaryKeysW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLPrimaryKeysW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8D038
-		WCHAR *             0x005FD694 [      -3] "export\ 0"
+		WCHAR *             0x006FD70C [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
 		SWORD                       -3 
-		WCHAR *             0x00658D3C [      -3] "scheme.AccountsReceivable_Customer\ 0"
+		WCHAR *             0x007565BC [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8D038
 		SQLSMALLINT                  1 
@@ -2787,27 +2787,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF6C
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B410
+		HSTMT               0x00758F18
 		WCHAR *             0x0019E5DC
 		SDWORD *            0x0019E68C
 		WCHAR *             0x0019E1DC 
 		SWORD                      512 
 		SWORD *             0x0019E690
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B410
+		HSTMT               0x00758F18
 		WCHAR *             0x0019E5DC
 		SDWORD *            0x0019E68C
 		WCHAR *             0x0019E1DC 
 		SWORD                      512 
 		SWORD *             0x0019E690
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8D038
 		SQLSMALLINT                  1 
@@ -2817,7 +2817,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF6C
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -2827,9 +2827,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF8C
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E5FC
 		SDWORD *            0x0019E6AC
@@ -2837,9 +2837,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW
 		SWORD                      512 
 		SWORD *             0x0019E6B0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E5FC
 		SDWORD *            0x0019E6AC
@@ -2847,7 +2847,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDL
 		SWORD                      512 
 		SWORD *             0x0019E6B0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -2857,161 +2857,161 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF8C
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8D038
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8D038
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLAllocStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLAllocStmt 
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F358
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLAllocStmt  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		HSTMT *             0x0019F358 ( 0x02B8D038)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       93 <SQL_QUOTED_IDENTIFIER_CASE>
 		PTR                 0x0019F38C
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       93 <SQL_QUOTED_IDENTIFIER_CASE>
 		PTR                 0x0019F38C (0) <unknown>
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       30 <SQL_MAX_COLUMN_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       34 <SQL_MAX_CATALOG_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       32 <SQL_MAX_SCHEMA_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F374
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       35 <SQL_MAX_TABLE_NAME_LEN>
 		PTR                 0x0019F374 (0)
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetInfoW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetInfoW 
 		HDBC                0x02B8BD70
 		UWORD                       85 <SQL_NULL_COLLATION>
-		PTR                 0x00655940
+		PTR                 0x00755680
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetInfoW  with return code 0 (SQL_SUCCESS)
 		HDBC                0x02B8BD70
 		UWORD                       85 <SQL_NULL_COLLATION>
-		PTR                 0x00655940 (0) <SQL_NC_HIGH>
+		PTR                 0x00755680 (0) <SQL_NC_HIGH>
 		SWORD                        2 
 		SWORD *             0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLStatisticsW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLStatisticsW 
 		HSTMT               0x02B8D038
-		WCHAR *             0x005FD694 [      -3] "export\ 0"
+		WCHAR *             0x006FD70C [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
 		SWORD                       -3 
-		WCHAR *             0x00658D3C [      -3] "scheme.AccountsReceivable_Customer\ 0"
+		WCHAR *             0x007565BC [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 		UWORD                        1 <SQL_INDEX_ALL>
 		UWORD                        1 <SQL_ENSURE>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLStatisticsW 
-		HSTMT               0x0065B7F8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLStatisticsW 
+		HSTMT               0x00758E00
 		WCHAR *             0x02B8C4C8 [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
@@ -3021,8 +3021,8 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLStatisticsW
 		UWORD                        1 <SQL_INDEX_ALL>
 		UWORD                        1 <SQL_ENSURE>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLStatisticsW  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0065B7F8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLStatisticsW  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x00758E00
 		WCHAR *             0x02B8C4C8 [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
@@ -3032,18 +3032,18 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLStatisticsW  with return code -2 (SQL_INVALID_
 		UWORD                        1 <SQL_INDEX_ALL>
 		UWORD                        1 <SQL_ENSURE>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLStatisticsW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLStatisticsW  with return code -2 (SQL_INVALID_HANDLE)
 		HSTMT               0x02B8D038
-		WCHAR *             0x005FD694 [      -3] "export\ 0"
+		WCHAR *             0x006FD70C [      -3] "export\ 0"
 		SWORD                       -3 
 		WCHAR *             0x00000000 <null pointer>
 		SWORD                       -3 
-		WCHAR *             0x00658D3C [      -3] "scheme.AccountsReceivable_Customer\ 0"
+		WCHAR *             0x007565BC [      -3] "scheme.AccountsReceivable_Customer\ 0"
 		SWORD                       -3 
 		UWORD                        1 <SQL_INDEX_ALL>
 		UWORD                        1 <SQL_ENSURE>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8D038
 		SQLSMALLINT                  1 
@@ -3053,27 +3053,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF48
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B7F8
+		HSTMT               0x00758E00
 		WCHAR *             0x0019E5B8
 		SDWORD *            0x0019E668
 		WCHAR *             0x0019E1B8 
 		SWORD                      512 
 		SWORD *             0x0019E66C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0065B7F8
+		HSTMT               0x00758E00
 		WCHAR *             0x0019E5B8
 		SDWORD *            0x0019E668
 		WCHAR *             0x0019E1B8 
 		SWORD                      512 
 		SWORD *             0x0019E66C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8D038
 		SQLSMALLINT                  1 
@@ -3083,7 +3083,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF48
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -3093,9 +3093,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF68
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E5D8
 		SDWORD *            0x0019E688
@@ -3103,9 +3103,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW
 		SWORD                      512 
 		SWORD *             0x0019E68C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019E5D8
 		SDWORD *            0x0019E688
@@ -3113,7 +3113,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDL
 		SWORD                      512 
 		SWORD *             0x0019E68C
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -3123,47 +3123,47 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EF68
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8D038
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8D038
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8CCC8
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8CCC8
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtAttrW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtAttrW 
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F434
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetStmtOption 
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetStmtOption 
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F434
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
-		HSTMT               0x0062D5D8
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtOption  with return code -2 (SQL_INVALID_HANDLE)
+		HSTMT               0x0072D448
 		UWORD                        6 
 		PTR                0x0019F434
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetStmtAttrW  with return code -2 (SQL_INVALID_HANDLE)
 		SQLHSTMT            0x02B8C958
 		SQLINTEGER                   6 <SQL_ATTR_CURSOR_TYPE>
 		SQLPOINTER          0x0019F434
 		SQLINTEGER                  -5 
 		SQLINTEGER *        0x00000000
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -3173,27 +3173,27 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EFD0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019E640
 		SDWORD *            0x0019E6F0
 		WCHAR *             0x0019E240 
 		SWORD                      512 
 		SWORD *             0x0019E6F4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
 		HDBC                0x00000000
-		HSTMT               0x0062D5D8
+		HSTMT               0x0072D448
 		WCHAR *             0x0019E640
 		SDWORD *            0x0019E6F0
 		WCHAR *             0x0019E240 
 		SWORD                      512 
 		SWORD *             0x0019E6F4
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                  3 <SQL_HANDLE_STMT>
 		SQLHANDLE           0x02B8C958
 		SQLSMALLINT                  1 
@@ -3203,39 +3203,39 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code -1 (SQL_ERROR)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019EFD0
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        2 <SQL_UNBIND>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        0 <SQL_CLOSE>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeStmt 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeStmt 
 		HSTMT               0x02B8C958
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeStmt  with return code 0 (SQL_SUCCESS)
 		HSTMT               0x02B8C958
 		UWORD                        1 <SQL_DROP>
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLFreeConnect 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLFreeConnect 
 		HDBC                0x02B8BD70
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLFreeConnect  with return code -1 (SQL_ERROR)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLFreeConnect  with return code -1 (SQL_ERROR)
 		HDBC                0x02B8BD70
 
 		DIAG [S1010] [Microsoft][ODBC Driver Manager] Function sequence error (0) 
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -3245,7 +3245,7 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F7CC
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  1 
@@ -3255,7 +3255,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 0 (SQL_SUCCESS)
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F7CC (56)
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLGetDiagRecW 
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  2 
@@ -3265,9 +3265,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLGetDiagRecW
 		SQLSMALLINT                512 
 		SQLSMALLINT *       0x0019F7CC
 
-ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW 
+ECRICRLimUpd  - 44ec-2df8	ENTER SQLErrorW 
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019EE3C
 		SDWORD *            0x0019EEEC
@@ -3275,9 +3275,9 @@ ECRICRLimUpd  - 4590-9b4	ENTER SQLErrorW
 		SWORD                      512 
 		SWORD *             0x0019EEF0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDLE)
 		HENV                0x00000000
-		HDBC                0x0062F4C0
+		HDBC                0x0072F360
 		HSTMT               0x00000000
 		WCHAR *             0x0019EE3C
 		SDWORD *            0x0019EEEC
@@ -3285,7 +3285,7 @@ ECRICRLimUpd  - 4590-9b4	EXIT  SQLErrorW  with return code -2 (SQL_INVALID_HANDL
 		SWORD                      512 
 		SWORD *             0x0019EEF0
 
-ECRICRLimUpd  - 4590-9b4	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
+ECRICRLimUpd  - 44ec-2df8	EXIT  SQLGetDiagRecW  with return code 100 (SQL_NO_DATA_FOUND)
 		SQLSMALLINT                  2 <SQL_HANDLE_DBC>
 		SQLHANDLE           0x02B8BD70
 		SQLSMALLINT                  2 

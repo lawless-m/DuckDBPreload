@@ -53,7 +53,12 @@
       "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: implement custom 32-bit ODBC driver to workaround DuckDB SQLFetch bug\n\nCreated a minimal ODBC 2.x driver that loads credit limit data from CSV\nto bypass a critical bug in DuckDB''s 32-bit ODBC driver where SQLFetch\nreturns SQL_ERROR instead of fetching rows.\n\nKey features:\n- CSV-based data source \\(credit_data.csv with 16 customer records\\)\n- ODBC 2.x SQLExtendedFetch implementation with row-wise binding\n- Proper offset pointer handling for application memory writes\n- CHAR\\(8\\) customer IDs \\(space-padded\\) and DOUBLE numeric columns\n- Full metadata support \\(SQLDescribeCol, SQLColAttribute, SQLGetInfo\\)\n- Stub implementations for SQLTables/SQLColumns/SQLGetTypeInfo\n\nTechnical implementation:\n- Statement structure tracks row_bind_offset_ptr and row_bind_type\n- SQLSetStmtAttr captures SQL_ATTR_ROW_BIND_OFFSET_PTR \\(23\\)\n- SQLExtendedFetch uses pointer arithmetic: base + offset + column_offset\n- Verified working with ECRICRLimUpd application \\(fetched all 16 rows\\)\n\nIncludes both CSV-based \\(simple_odbc/\\) and hardcoded \\(hardcode-odbc/\\)\nversions, build scripts, registry files for driver registration, and\ncomprehensive documentation.\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude Sonnet 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
       "Bash(powershell -ExecutionPolicy Bypass -File BUILD.ps1:*)",
       "Bash(git restore:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git checkout:*)",
+      "Bash(\"C:\\\\Program Files \\(x86\\)\\\\Microsoft Visual Studio\\\\2019\\\\BuildTools\\\\VC\\\\Auxiliary\\\\Build\\\\vcvars32.bat\")",
+      "Bash(cl /LD /MD simple_odbc.c /link /DEF:simple_odbc.def odbc32.lib odbccp32.lib /OUT:simple_odbc.dll)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File c:\\\\Users\\\\matthew.heath\\\\Git\\\\DuckDBPreload\\\\hardcode-odbc\\\\build.ps1)",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File c:/Users/matthew.heath/Git/DuckDBPreload/hardcode-odbc/build.ps1)"
     ]
   }
 }

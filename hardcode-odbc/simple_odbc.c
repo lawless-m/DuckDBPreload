@@ -274,6 +274,30 @@ SQLRETURN SQL_API SQLGetConnectAttr(SQLHDBC h, SQLINTEGER a, SQLPOINTER v, SQLIN
     return SQL_SUCCESS;
 }
 
+/* SQLGetConnectOption - ODBC 2.x */
+SQLRETURN SQL_API SQLGetConnectOption(SQLHDBC hdbc, SQLUSMALLINT opt, SQLPOINTER val) {
+    debug_log("SQLGetConnectOption: called (ODBC 2.x compat)");
+    return SQLGetConnectAttr(hdbc, opt, val, SQL_MAX_OPTION_STRING_LENGTH, NULL);
+}
+
+/* SQLGetConnectOptionW - ODBC 2.x */
+SQLRETURN SQL_API SQLGetConnectOptionW(SQLHDBC hdbc, SQLUSMALLINT opt, SQLPOINTER val) {
+    debug_log("SQLGetConnectOptionW: called (ODBC 2.x compat)");
+    return SQLGetConnectAttr(hdbc, opt, val, SQL_MAX_OPTION_STRING_LENGTH, NULL);
+}
+
+/* SQLSetConnectOption - ODBC 2.x */
+SQLRETURN SQL_API SQLSetConnectOption(SQLHDBC hdbc, SQLUSMALLINT opt, SQLULEN val) {
+    debug_log("SQLSetConnectOption: called (ODBC 2.x compat)");
+    return SQLSetConnectAttr(hdbc, opt, (SQLPOINTER)val, 0);
+}
+
+/* SQLSetConnectOptionW - ODBC 2.x */
+SQLRETURN SQL_API SQLSetConnectOptionW(SQLHDBC hdbc, SQLUSMALLINT opt, SQLULEN val) {
+    debug_log("SQLSetConnectOptionW: called (ODBC 2.x compat)");
+    return SQLSetConnectAttr(hdbc, opt, (SQLPOINTER)val, 0);
+}
+
 /* SQLConnect */
 SQLRETURN SQL_API SQLConnect(
     SQLHDBC hdbc,
@@ -411,6 +435,51 @@ SQLRETURN SQL_API SQLExecDirectW(
     /* Reset cursor */
     stmt->current_row = -1;
     debug_log("SQLExecDirectW: returning SQL_SUCCESS");
+    return SQL_SUCCESS;
+}
+
+/* SQLPrepare - ANSI version */
+SQLRETURN SQL_API SQLPrepare(
+    SQLHSTMT hstmt,
+    SQLCHAR *szSqlStr,
+    SQLINTEGER cchSqlStr)
+{
+    debug_log("SQLPrepare: called (ANSI)");
+    Statement *stmt = (Statement*)hstmt;
+    if (stmt->magic != STMT_MAGIC) return SQL_ERROR;
+
+    /* Just reset cursor - we don't actually parse or prepare */
+    stmt->current_row = -1;
+    debug_log("SQLPrepare: returning SQL_SUCCESS");
+    return SQL_SUCCESS;
+}
+
+/* SQLPrepareW - Unicode version */
+SQLRETURN SQL_API SQLPrepareW(
+    SQLHSTMT hstmt,
+    SQLWCHAR *szSqlStr,
+    SQLINTEGER cchSqlStr)
+{
+    debug_log("SQLPrepareW: called (Unicode)");
+    Statement *stmt = (Statement*)hstmt;
+    if (stmt->magic != STMT_MAGIC) return SQL_ERROR;
+
+    /* Just reset cursor - we don't actually parse or prepare */
+    stmt->current_row = -1;
+    debug_log("SQLPrepareW: returning SQL_SUCCESS");
+    return SQL_SUCCESS;
+}
+
+/* SQLExecute - Execute a prepared statement */
+SQLRETURN SQL_API SQLExecute(SQLHSTMT hstmt)
+{
+    debug_log("SQLExecute: called");
+    Statement *stmt = (Statement*)hstmt;
+    if (stmt->magic != STMT_MAGIC) return SQL_ERROR;
+
+    /* Reset cursor */
+    stmt->current_row = -1;
+    debug_log("SQLExecute: returning SQL_SUCCESS");
     return SQL_SUCCESS;
 }
 
@@ -770,6 +839,63 @@ SQLRETURN SQL_API SQLFetch(SQLHSTMT h) {
     return SQL_SUCCESS;
 }
 
+/* SQLExtendedFetch - ODBC 2.x compatibility */
+SQLRETURN SQL_API SQLExtendedFetch(
+    SQLHSTMT hstmt,
+    SQLUSMALLINT fFetchType,
+    SQLLEN irow,
+    SQLULEN *pcrow,
+    SQLUSMALLINT *rgfRowStatus)
+{
+    char buf[128];
+    sprintf(buf, "SQLExtendedFetch: called with FetchType=%d", fFetchType);
+    debug_log(buf);
+
+    Statement *stmt = (Statement*)hstmt;
+    if (stmt->magic != STMT_MAGIC) {
+        debug_log("SQLExtendedFetch: bad magic!");
+        return SQL_ERROR;
+    }
+
+    /* Only support SQL_FETCH_NEXT */
+    if (fFetchType != 1) { /* SQL_FETCH_NEXT = 1 */
+        debug_log("SQLExtendedFetch: unsupported fetch type");
+        return SQL_ERROR;
+    }
+
+    stmt->current_row++;
+
+    if (stmt->current_row >= NUM_ROWS) {
+        debug_log("SQLExtendedFetch: SQL_NO_DATA");
+        if (pcrow) *pcrow = 0;
+        return SQL_NO_DATA;
+    }
+
+    sprintf(buf, "SQLExtendedFetch: Fetching row %d", stmt->current_row);
+    debug_log(buf);
+
+    /* Copy data to bound buffers */
+    if (stmt->bound_col1) {
+        memcpy(stmt->bound_col1, test_data[stmt->current_row].customer, 8);
+        stmt->bound_col1[8] = '\0';
+        if (stmt->ind1) *stmt->ind1 = 8;
+    }
+    if (stmt->bound_col2) {
+        *stmt->bound_col2 = test_data[stmt->current_row].sum_amount;
+        if (stmt->ind2) *stmt->ind2 = sizeof(double);
+    }
+    if (stmt->bound_col3) {
+        *stmt->bound_col3 = test_data[stmt->current_row].credit_limit;
+        if (stmt->ind3) *stmt->ind3 = sizeof(double);
+    }
+
+    if (pcrow) *pcrow = 1; /* 1 row fetched */
+    if (rgfRowStatus) rgfRowStatus[0] = 0; /* SQL_ROW_SUCCESS */
+
+    debug_log("SQLExtendedFetch: SQL_SUCCESS");
+    return SQL_SUCCESS;
+}
+
 /* SQLSetStmtAttr */
 SQLRETURN SQL_API SQLSetStmtAttr(SQLHSTMT h, SQLINTEGER a, SQLPOINTER v, SQLINTEGER l) {
     debug_log("SQLSetStmtAttr: called");
@@ -795,6 +921,18 @@ SQLRETURN SQL_API SQLGetStmtAttr(SQLHSTMT h, SQLINTEGER a, SQLPOINTER v, SQLINTE
     if (sl) *sl = 0;
     debug_log("SQLGetStmtAttr: returning SQL_SUCCESS");
     return SQL_SUCCESS;
+}
+
+/* SQLGetStmtOption - ODBC 2.x */
+SQLRETURN SQL_API SQLGetStmtOption(SQLHSTMT hstmt, SQLUSMALLINT opt, SQLPOINTER val) {
+    debug_log("SQLGetStmtOption: called (ODBC 2.x compat)");
+    return SQLGetStmtAttr(hstmt, opt, val, SQL_MAX_OPTION_STRING_LENGTH, NULL);
+}
+
+/* SQLSetStmtOption - ODBC 2.x */
+SQLRETURN SQL_API SQLSetStmtOption(SQLHSTMT hstmt, SQLUSMALLINT opt, SQLULEN val) {
+    debug_log("SQLSetStmtOption: called (ODBC 2.x compat)");
+    return SQLSetStmtAttr(hstmt, opt, (SQLPOINTER)val, 0);
 }
 
 /* SQLFreeStmt */
@@ -880,6 +1018,36 @@ SQLRETURN SQL_API SQLGetDiagRec(
     SQLSMALLINT *tl)
 {
     debug_log("SQLGetDiagRec: called");
+    return SQL_NO_DATA;
+}
+
+/* SQLError - ODBC 2.x compatibility */
+SQLRETURN SQL_API SQLError(
+    SQLHENV henv,
+    SQLHDBC hdbc,
+    SQLHSTMT hstmt,
+    SQLCHAR *szSqlState,
+    SQLINTEGER *pfNativeError,
+    SQLCHAR *szErrorMsg,
+    SQLSMALLINT cbErrorMsgMax,
+    SQLSMALLINT *pcbErrorMsg)
+{
+    debug_log("SQLError: called (ODBC 2.x compat)");
+    return SQL_NO_DATA;
+}
+
+/* SQLErrorW - ODBC 2.x compatibility */
+SQLRETURN SQL_API SQLErrorW(
+    SQLHENV henv,
+    SQLHDBC hdbc,
+    SQLHSTMT hstmt,
+    SQLWCHAR *szSqlState,
+    SQLINTEGER *pfNativeError,
+    SQLWCHAR *szErrorMsg,
+    SQLSMALLINT cbErrorMsgMax,
+    SQLSMALLINT *pcbErrorMsg)
+{
+    debug_log("SQLErrorW: called (ODBC 2.x compat)");
     return SQL_NO_DATA;
 }
 

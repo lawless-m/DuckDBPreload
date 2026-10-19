@@ -4,6 +4,14 @@ EXPORTS
     SQLAllocConnect
     SQLAllocEnv
     SQLAllocStmt
+    SQLError
+    SQLErrorW
+    SQLGetConnectOption
+    SQLGetConnectOptionW
+    SQLGetStmtOption
+    SQLSetConnectOption
+    SQLSetConnectOptionW
+    SQLSetStmtOption
     ; Core ODBC 3.x functions
     SQLAllocHandle
     SQLBindCol
